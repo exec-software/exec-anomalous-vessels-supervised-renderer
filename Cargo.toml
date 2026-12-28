@@ -17,7 +17,7 @@ bench = false
 
 [dependencies]
 anomalous-abi.workspace = true
-anomalous-desktop-renderer = { path = "../../crates/anomalous-desktop-renderer", default-features = false }
+anomalous-desktop-renderer = { path = "../../crates/desktop-renderer", default-features = false }
 
 [build-dependencies]
-anomalous-desktop-renderer = { path = "../../crates/anomalous-desktop-renderer", features = ["scene_conformance"] }
+anomalous-desktop-renderer = { path = "../../crates/desktop-renderer", features = ["scene_conformance"] }
